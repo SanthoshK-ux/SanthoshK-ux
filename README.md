@@ -3,24 +3,20 @@
 \<h3 align="center">Data Analyst | Aspiring Data Scientist | Aspiring ML Engineer\</h3>
 
 \<p align="center">
-&#x20; Turning Data Into Insights, Intelligence & Impact 🚀
+&#x20; \<b>Turning Data Into Insights, Intelligence & Impact 🚀\</b>
 \</p>
 
-\<!-- ================= BANNER IMAGE SPACE ================= -->
+\<!-- =============== BANNER IMAGE SPACE =============== -->
 
-\<!-- Add your banner image to this location in your GitHub repository -->
+\<!-- Upload your banner image to this repository and add its path below -->
 
-\<p align="center">
-&#x20; \<img src="YOUR_BANNER_IMAGE_PATH" width="100%" alt="Santhosh K - GitHub Banner"/>
-\</p>
+\<!-- Example: ![Banner]\(images/banner.png) -->
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/SanthoshK-ux](https://github.com/SanthoshK-ux)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=SanthoshK-ux&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=SanthoshK-ux\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views"/>
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=SanthoshK-ux&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=SanthoshK-ux\&label=PROFILE%20VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile Views"/>
 &#x20; \</a>
-&#x20; \<a href="[https://github.com/SanthoshK-ux?tab=followers](https://github.com/SanthoshK-ux?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/SanthoshK-ux?style=for-the-badge&color=blue](https://img.shields.io/github/followers/SanthoshK-ux?style=for-the-badge\&color=blue)" alt="Followers"/>
-&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/github/followers/SanthoshK-ux?style=for-the-badge&color=blue](https://img.shields.io/github/followers/SanthoshK-ux?style=for-the-badge\&color=blue)" alt="GitHub Followers"/>
 \</p>
 
 ---
@@ -33,7 +29,7 @@
 - 🐍 Working with Python, SQL, Excel and Power BI
 - 📈 Interested in transforming raw data into meaningful insights
 - 🤖 Exploring Machine Learning and intelligent applications
-- 🌱 Always learning, building and improving my skills.
+- 🌱 Always learning, building and improving my skills
 
 ## 🎯 Career Focus
 
@@ -52,120 +48,101 @@
 ### 💻 Programming Languages
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" alt="Programming Languages"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" alt="Python Java MySQL"/>
 \</p>
 
 ### 📊 Data Analytics & Visualization
 
 \<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge\&logo=microsoft\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" alt="Excel"/>
+&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" alt="Power BI"/>
+&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" alt="Tableau"/>
+&#x20; \<img src="[https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge\&logo=microsoft\&logoColor=white)" alt="Power Query"/>
 \</p>
 
 ### 🤖 AI & Machine Learning
 
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn](https://skillicons.dev/icons?i=tensorflow,sklearn)" alt="AI and Machine Learning"/>
-&#x20; \<img src="[https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge](https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn](https://skillicons.dev/icons?i=tensorflow,sklearn)" alt="TensorFlow Scikit-learn"/>
+&#x20; \<img src="[https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge](https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge)" alt="NLP"/>
+&#x20; \<img src="[https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge)" alt="Generative AI"/>
 \</p>
 
 ---
 
 ## 🔧 Tools & Technologies
 
-\<!-- Add or remove tools anytime. Keep your tool icons below. -->
-
 \<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,anaconda,jupyter,googlecloud,html,css](https://skillicons.dev/icons?i=git,github,vscode,anaconda,jupyter,googlecloud,html,css)" alt="Tools and Technologies"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,anaconda,jupyter,gcp,html,css](https://skillicons.dev/icons?i=git,github,vscode,anaconda,jupyter,gcp,html,css)" alt="Tools and Technologies"/>
 \</p>
 
-### ➕ Add More Tools Here
+### ➕ Additional Tools
 
-\<!-- TOOL IMAGE SPACE 1 -->
+\<!-- Add more technology icons here -->
 
-\<!-- Add your next tool icon or image here -->
-
-\<!-- TOOL IMAGE SPACE 2 -->
-
-\<!-- Add your next tool icon or image here -->
-
-\<!-- TOOL IMAGE SPACE 3 -->
-
-\<!-- Add your next tool icon or image here -->
+\<!-- Example: \<img src="YOUR_TOOL_ICON_URL" height="40" alt="Tool Name"/> -->
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🤖 AI Resume Analyzer
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>🤖 AI Resume Analyzer\</h3>
+&#x20;     \<p>AI-powered resume analysis application that evaluates resumes, provides ATS scores, identifies skill gaps and generates personalized feedback.\</p>
+&#x20;     \<b>Technologies:\</b> Python | NLP | AI
+&#x20;     \<br/>\<br/>
+&#x20;     \<a href="[https://github.com/SanthoshK-ux/AI-Resume-Analyzer](https://github.com/SanthoshK-ux/AI-Resume-Analyzer)">View Project →\</a>
+&#x20;   \</td>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>📊 HR Data Analytics\</h3>
+&#x20;     \<p>Power BI dashboard project focused on employee insights, workforce analysis and HR reporting.\</p>
+&#x20;     \<b>Technologies:\</b> Power BI | Excel | Analytics
+&#x20;     \<br/>\<br/>
+&#x20;     \<a href="[https://github.com/SanthoshK-ux/HR-Data-Analytics](https://github.com/SanthoshK-ux/HR-Data-Analytics)">View Project →\</a>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>🌦️ Weather Dash Pro\</h3>
+&#x20;     \<p>Flask-based weather application featuring live weather information, a 5-day forecast and an interactive world map.\</p>
+&#x20;     \<b>Technologies:\</b> Flask | Python | HTML
+&#x20;     \<br/>\<br/>
+&#x20;     \<a href="[https://github.com/SanthoshK-ux/Weather-Dash-Pro](https://github.com/SanthoshK-ux/Weather-Dash-Pro)">View Project →\</a>
+&#x20;   \</td>
+&#x20;   \<td width="50%">
+&#x20;     \<h3>🧠 Reflect AI\</h3>
+&#x20;     \<p>AI-powered personal journal and reflection application with user authentication and cloud-based data storage.\</p>
+&#x20;     \<b>Technologies:\</b> TypeScript | Firebase | AI
+&#x20;     \<br/>\<br/>
+&#x20;     \<a href="[https://github.com/SanthoshK-ux/Reflect-Ai-](https://github.com/SanthoshK-ux/Reflect-Ai-)">View Project →\</a>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
-An AI-powered application designed to analyze resumes and help understand skills and job relevance.
-
-**Focus:** Python | NLP | AI | Resume Analysis
-
-🔗 [View Repository](https://github.com/SanthoshK-ux/AI-Resume-Analyzer)
-
-### 2. 📊 HR Data Analytics Dashboard
-
-An analytics project focused on HR data, workforce insights and dashboard-based reporting.
-
-**Focus:** Power BI | Excel | Data Analytics | Visualization
-
-🔗 [View Repository](https://github.com/SanthoshK-ux/HR-Data-Analytics)
-
-### 3. 🌦️ Weather Dash Pro
-
-A weather-focused application with a data visualization and analytics approach.
-
-**Focus:** Python | Data Visualization | Weather Data
-
-🔗 [View Repository](https://github.com/SanthoshK-ux/Weather-Dash-Pro)
-
-### 4. 🧠 Reflect AI
-
-An AI-related project exploring intelligent application development.
-
-**Focus:** AI | Application Development
-
-🔗 [View Repository](https://github.com/SanthoshK-ux/Reflect-Ai-)
-
-### ➕ More Projects
-
-Explore my other projects and repositories:
-
-🔗 [View All Repositories](https://github.com/SanthoshK-ux?tab=repositories)
+\<p align="center">
+&#x20; \<a href="[https://github.com/SanthoshK-ux?tab=repositories](https://github.com/SanthoshK-ux?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="All Repositories"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 📈 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=SanthoshK-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SanthoshK-ux\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="180" alt="GitHub Statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SanthoshK-ux&layout=compact&langs_count=8&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SanthoshK-ux\&layout=compact\&langs_count=8\&theme=tokyonight\&hide_border=true)" height="180" alt="Most Used Languages"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=SanthoshK-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SanthoshK-ux\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="180" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SanthoshK-ux&layout=compact&langs_count=8&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SanthoshK-ux\&layout=compact\&langs_count=8\&theme=tokyonight\&hide_border=true)" height="180" alt="Most Used Languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=SanthoshK-ux&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SanthoshK-ux\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=SanthoshK-ux&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SanthoshK-ux\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
 
 ---
 
 ## 💻 Coding Profiles
 
-\<p align="center">
-&#x20; \<a href="[https://leetcode.com/u/WaySAWHZMJ/](https://leetcode.com/u/WaySAWHZMJ/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.codechef.com/users/angel_heart_07](https://www.codechef.com/users/angel_heart_07)">
-&#x20;   \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://leetcode.com/u/WaySAWHZMJ/](https://leetcode.com/u/WaySAWHZMJ/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a>   \<a href="[https://www.codechef.com/users/angel_heart_07](https://www.codechef.com/users/angel_heart_07)">     \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>   \</a> \</p>
 
-- 🧩 Practicing problem-solving and coding challenges.
-- 🏅 400+ problems solved on CodeChef (as previously reported).
+- 🧩 Practicing problem-solving and coding challenges
+- 🏅 400+ problems solved on CodeChef (previously reported)
 
 ---
 
@@ -190,19 +167,19 @@ Ramco Institute of Technology, Rajapalayam
 
 ---
 
-## 🖼️ Additional Images & Highlights
+## 🖼️ Project Screenshots & Gallery
+
+\<!-- Add your project screenshots below -->
+
+\<!-- Example: \<p align="center">   \<img src="images/dashboard.png" width="80%" alt="Power BI Dashboard"/> \</p> -->
 
 \<!-- PROFILE PHOTO SPACE -->
 
-\<!-- Add a professional profile image here if required -->
+\<!-- Add your professional profile image here if required -->
 
 \<!-- CERTIFICATE IMAGE SPACE -->
 
-\<!-- Add your certificate images here -->
-
-\<!-- PROJECT SCREENSHOT SPACE -->
-
-\<!-- Add your dashboard and project screenshots here -->
+\<!-- Add certificate images here -->
 
 ---
 
@@ -225,12 +202,16 @@ Ramco Institute of Technology, Rajapalayam
 
 ---
 
-\<p align="center">   \<i>"Great things are done by a series of small things brought together."\</i> \</p>
+\<p align="center">
+&#x20; \<i>"Turning curiosity into knowledge and data into impact."\</i>
+\</p>
 
 \<h3 align="center">✨ Thanks for visiting my GitHub profile! ✨\</h3>
 
-\<p align="center">   ⭐ Explore my repositories • Connect • Collaborate • Keep Learning \</p>
+\<p align="center">
+&#x20; ⭐ Explore • Connect • Collaborate • Keep Learning
+\</p>
 
-\<!-- Footer image space -->
+\<!-- =============== FOOTER BANNER SPACE =============== -->
 
-\<!-- You can add a custom footer banner here -->
+\<!-- Add a custom footer image here when ready -->&#x20;
