@@ -1,227 +1,199 @@
-# 👋 Hi, I'm Santhosh K
+&#x20;\<div align="center">
 
-<h3 align="center">Data Analyst | Aspiring Data Scientist | Aspiring ML Engineer</h3>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=230&section=header&text=Santhosh%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Aspiring%20Data%20Scientist%20%7C%20Aspiring%20ML%20Engineer&descAlignY=62&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:38BDF8\&height=230\&section=header\&text=Santhosh%20K\&fontSize=60\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Data%20Analyst%20%7C%20Aspiring%20Data%20Scientist%20%7C%20Aspiring%20ML%20Engineer\&descAlignY=62\&descSize=17)" width="100%" alt="Santhosh K banner"/>
 
-<p align="center">
-  <b>Turning Data Into Insights, Intelligence & Impact 🚀</b>
-</p>
+# Hello, I'm Santhosh K 👋
 
-<p align="center">
-  <a href="https://github.com/SanthoshK-ux">
-    <img src="https://komarev.com/ghpvc/?username=SanthoshK-ux&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-  </a>
-  <img src="https://img.shields.io/github/followers/SanthoshK-ux?style=for-the-badge&color=blue" alt="GitHub Followers"/>
-</p>
+### Data Analyst | Aspiring Data Scientist | Aspiring ML Engineer
+
+*Turning Data Into Insights, Intelligence & Impact.*
+
+
+
+\
+
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Artificial Intelligence & Data Science Student
-- 🏫 Ramco Institute of Technology, Rajapalayam
-- 📊 Passionate about Data Analytics, Data Science and AI
-- 🐍 Working with Python, SQL, Excel and Power BI
-- 📈 Interested in transforming raw data into meaningful insights
-- 🤖 Exploring Machine Learning and intelligent applications
-- 🌱 Always learning, building and improving my skills
+I'm a B.Tech Artificial Intelligence and Data Science undergraduate at **Ramco Institute of Technology**, passionate about data analytics, business intelligence, data science, and machine learning.
 
-## 🎯 Career Focus
+- 🎓 B.Tech Artificial Intelligence & Data Science — Expected 2028
+- 📊 CGPA: **8.1 / 10**
+- 💡 Interested in Data Analytics, Data Science, AI & Machine Learning
+- 💻 Building practical projects using Python, SQL, Power BI and Excel
+- 🧠 Solved 400+ coding problems on CodeChef
+- 🚀 Continuously learning and building real-world projects
 
-| Area | Focus |
-|---|---|
-| 📊 Data Analytics | Data Cleaning, EDA, Visualization |
-| 🧠 Data Science | Statistics, Machine Learning |
-| 🤖 Artificial Intelligence | NLP, AI-powered Applications |
-| 📈 Business Intelligence | Power BI, DAX, Excel |
-| 💻 Programming | Python, SQL, Java |
+## 📈 Career Focus
+
+| Area                  | Focus                              |
+| --------------------- | ---------------------------------- |
+| Data Analytics        | Data Cleaning, EDA, Reporting      |
+| Business Intelligence | Power BI, DAX, Excel               |
+| Data Science          | Data Analysis, Feature Engineering |
+| Machine Learning      | ML Fundamentals, NLP               |
+| Programming           | Python, SQL, Java                  |
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+### Programming Languages
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql" alt="Programming Languages"/>
-</p>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=python,java,mysql](https://skillicons.dev/icons?i=python,java,mysql)" height="65" alt="Python Java MySQL"/>
+\</p>
+\<p align="center">\<strong>Python • SQL • Java • MySQL\</strong>\</p>
 
-### 📊 Data Analytics & Visualization
+### Data Analytics & Visualization
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query"/>
-</p>
+\<p align="center">
+\<img src="[https://img.icons8.com/color/96/power-bi.png](https://img.icons8.com/color/96/power-bi.png)" height="55" alt="Power BI"/>
+\<img src="[https://img.icons8.com/color/96/microsoft-excel-2019.png](https://img.icons8.com/color/96/microsoft-excel-2019.png)" height="55" alt="Excel"/>
+\<img src="[https://img.icons8.com/color/96/tableau-software.png](https://img.icons8.com/color/96/tableau-software.png)" height="55" alt="Tableau"/>
+\</p>
+\<p align="center">\<strong>Power BI • Microsoft Excel • Tableau • Power Query • DAX\</strong>\</p>
 
-### 🤖 AI & Machine Learning
+### AI, ML & Development Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge" alt="NLP"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge" alt="Generative AI"/>
-</p>
-
----
-
-## 🔧 Tools & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,jupyter,gcp,html,css" alt="Tools and Technologies"/>
-</p>
-
-**Additional Tools:** MySQL Workbench | XAMPP | Google Cloud | Power Query | DAX
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=github,vscode,googlecloud](https://skillicons.dev/icons?i=github,vscode,googlecloud)" height="55" alt="GitHub VS Code Google Cloud"/>
+\</p>
+\<p align="center">\<strong>NLP • TF-IDF • Sentence-Transformers • Gemini API • OpenAI API\</strong>\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<div align="center">
 
-### 🤖 AI Resume Analyzer
+\<table> \<tr> \<td width="50%" valign="top">
 
-AI-powered resume analysis application that evaluates resumes, provides ATS scores, identifies skill gaps and generates personalized feedback.
+### 🤖 01. AI Resume Analyzer
 
-**Technologies:** Python | NLP | AI
+An AI-powered resume analysis project designed to evaluate resumes against job descriptions and provide structured feedback.
 
-<a href="https://github.com/SanthoshK-ux/AI-Resume-Analyzer">🔗 View Project</a>
+**Technology Stack**
 
-</td>
-<td width="50%" valign="top">
+- Python
+- NLP
+- TF-IDF
+- Sentence-Transformers
+- Gemini API
+- OpenAI API
 
-### 📊 HR Data Analytics
+\</td>
+\<td width="50%" valign="top">
 
-Power BI dashboard focused on employee insights, workforce analysis and HR reporting.
+### 📊 02. HR Analytics Dashboard
 
-**Technologies:** Power BI | Excel | Analytics
+An interactive HR analytics dashboard that explores employee data, workforce distribution, and attrition insights.
 
-<a href="https://github.com/SanthoshK-ux/HR-Data-Analytics">🔗 View Project</a>
+**Technology Stack**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Power BI
+- Power Query
+- DAX
+- Microsoft Excel
 
-### 🌦️ Weather Dash Pro
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-Flask-based weather application featuring live weather information, a 5-day forecast and an interactive world map.
+### 🌦️ 03. Weather Application
 
-**Technologies:** Flask | Python | HTML
+A Python-based weather application that retrieves weather information using an external weather API.
 
-<a href="https://github.com/SanthoshK-ux/Weather-Dash-Pro">🔗 View Project</a>
+**Technology Stack**
 
-</td>
-<td width="50%" valign="top">
+- Python
+- Weather API
+- Data Handling
+- API Integration
 
-### 🧠 Reflect AI
+\</td>
+\<td width="50%" valign="top">
 
-AI-powered personal journal and reflection application with user authentication and cloud-based data storage.
+### 📚 04. More Projects Coming Soon
 
-**Technologies:** TypeScript | Firebase | AI
+Continuously developing practical projects in analytics, business intelligence, AI and machine learning.
 
-<a href="https://github.com/SanthoshK-ux/Reflect-Ai-">🔗 View Project</a>
+**Areas of Interest**
 
-</td>
-</tr>
-</table>
+- Data Analytics
+- Dashboard Development
+- Machine Learning
+- AI Applications
 
-<p align="center">
-  <a href="https://github.com/SanthoshK-ux?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Projects"/>
-  </a>
-</p>
+\</td>
+\</tr>
+\</table>
 
----
-
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SanthoshK-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanthoshK-ux&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SanthoshK-ux&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+\</div>
 
 ---
 
-## 💻 Coding Profiles
+## 🏆 Coding Profiles & Achievements
 
-<p align="center">
-  <a href="https://leetcode.com/u/WaySAWHZMJ/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="https://www.codechef.com/users/angel_heart_07">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-  </a>
-</p>
+\<div align="center">
 
-- 🧩 Practicing problem-solving and coding challenges
-- 🏅 400+ problems solved on CodeChef
+\<a href="[https://leetcode.com/u/WaySAWHZMJ/](https://leetcode.com/u/WaySAWHZMJ/)">
+\<img src="[https://img.shields.io/badge/LeetCode-Explore%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Explore%20My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
+\</a>
 
----
+\<a href="[https://www.codechef.com/users/angel_heart_07](https://www.codechef.com/users/angel_heart_07)">
+\<img src="[https://img.shields.io/badge/CodeChef-400%2B%20Problems-5B4638?style=for-the-badge&logo=codechef](https://img.shields.io/badge/CodeChef-400%2B%20Problems-5B4638?style=for-the-badge\&logo=codechef)" alt="CodeChef"/>
+\</a>
 
-## 🏆 Certifications & Learning
+\</div>
 
-- Tata Group – GenAI Powered Data Analytics Simulation (Forage)
-- Simplilearn – Machine Learning Using Python
-- Forage – Data Labelling
-- TCS iON – Career Edge
-- Cisco Networking Academy – Learning Certification
+- 🥇 400+ coding problems solved on CodeChef
+- 💻 Regular coding practice and problem-solving
+- 📈 Improving programming and analytical skills
 
 ---
 
-## 🎓 Education
+## 📜 Certifications & Learning
 
-**B.Tech – Artificial Intelligence and Data Science**
-
-Ramco Institute of Technology, Rajapalayam
-
-- CGPA: 8.1 / 10
-- Expected Graduation: 2028
-
----
-
-## 🖼️ Project Showcase
-
-<!-- Add your project screenshots here when available -->
-
-<!-- Example:
-<p align="center">
-  <img src="images/dashboard.png" width="80%" alt="Power BI Dashboard"/>
-</p>
--->
+- Tata Group — GenAI Powered Data Analytics Job Simulation (Forage)
+- Simplilearn — Machine Learning using Python
+- Forage — Data Labelling Job Simulation
+- TCS iON — Career Edge Employability Skills
+- Cisco Networking Academy — Technical Learning
 
 ---
 
-## 🤝 Connect With Me
+## 📊 GitHub Statistics
 
-<p align="center">
-  <a href="https://linkedin.com/in/santhosh-k-19a657343">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:santhoshsudha128@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/SanthoshK-ux">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://leetcode.com/u/WaySAWHZMJ/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-</p>
+\<div align="center">
+
+\<img height="190" src="[https://github-readme-stats.vercel.app/api?username=SanthoshK-ux&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SanthoshK-ux\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
+
+\<img height="190" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SanthoshK-ux&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SanthoshK-ux\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Programming Languages"/>
+
+\<img width="80%" src="[https://streak-stats.demolab.com?user=SanthoshK-ux&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SanthoshK-ux\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+
+\</div>
 
 ---
 
-<p align="center">
-  <i>"Turning curiosity into knowledge and data into impact."</i>
-</p>
+## 🤝 Let's Connect
 
-<h3 align="center">✨ Thanks for visiting my GitHub profile! ✨</h3>
+\<div align="center">
 
-<p align="center">
-  ⭐ Explore • Connect • Collaborate • Keep Learning
-</p>
+
+
+
+\
+
+
+**"Turning Data Into Insights, Intelligence & Impact."**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:38BDF8\&height=110\&section=footer)" width="100%" alt="Footer"/>
+
+\</div>
