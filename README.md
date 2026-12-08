@@ -4,6 +4,7 @@
   <a href="https://github.com/SanthoshK-ux"><img src="https://img.shields.io/badge/GitHub-SanthoshK--ux-111827?style=for-the-badge&amp;logo=github" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/santhosh-k-19a657343"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn" /></a>
   <a href="https://www.codechef.com/users/angel_heart_07"><img src="https://img.shields.io/badge/CodeChef-400%2B%20Solved-5B4638?style=for-the-badge&amp;logo=codechef" alt="CodeChef" /></a>
+  <a href="https://leetcode.com/u/WaySAWHZMJ/"><img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
 </div><h2 align="center">Hello, I'm Santhosh K 👋</h2>
 <p align="center"><strong>Artificial Intelligence &amp; Data Science Undergraduate | Data Analytics | AI &amp; ML</strong></p>
 <p align="center">I enjoy transforming raw data into useful insights and building practical, data-driven applications.</p>👨‍💻 About Me
@@ -53,6 +54,7 @@ Project repositories can be linked here as they are published. I have not added 
 - Networking & Technology Workshops — Cisco Networking Academy
 🏅 Highlights
 - 400+ problems solved on CodeChef
+- Practice profile: LeetCode
 - 8.1/10 CGPA in B.Tech Artificial Intelligence and Data Science
 - Hands-on project experience across analytics, dashboards, Python, and AI-powered applications
 📊 GitHub Overview
@@ -67,6 +69,7 @@ Project repositories can be linked here as they are published. I have not added 
   <a href="https://www.linkedin.com/in/santhosh-k-19a657343"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/SanthoshK-ux"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
   <a href="https://www.codechef.com/users/angel_heart_07"><img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef" /></a>
+  <a href="https://leetcode.com/u/WaySAWHZMJ/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
 </p><p align="center"><em>“Turning data into insights and ideas into impact.”</em></p><div align="center">
   <img src="./footer.svg" width="100%" alt="Profile footer" />
 </div>
