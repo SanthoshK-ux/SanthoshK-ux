@@ -213,5 +213,5 @@ flowchart LR
  
 [github.com/SanthoshK-ux](https://github.com/SanthoshK-ux) • Rajapalayam, Tamil Nadu, India
  
-<img src="./assets/footer.svg" alt="" width="100%"/>
+<img src="./footer.svg" alt="" width="100%"/>
  
