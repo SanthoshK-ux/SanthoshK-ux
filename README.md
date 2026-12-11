@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="./assets/banner.svg" alt="Santhosh K - AI & ML Engineer | Data Analyst" width="100%"/>
+<img src="./banner.svg" alt="Santhosh K - AI & ML Engineer | Data Analyst" width="100%"/>
  
 <p><i>Transforming raw data into clear insights, smarter decisions &amp; real impact.</i></p>
  
